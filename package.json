@@ -1,0 +1,13 @@
+{
+  "name": "marinduque-accommodation",
+  "version": "1.0.0",
+  "description": "Accommodation in Boac, Marinduque — website version of the presentation by Renz Saling",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,855 @@
+{
+  "title": "Accommodation",
+  "subtitle": "Accommodation in Boac Marinduque",
+  "presenters": ["Kyle Ivan Mendeja", "James Ivan Menorca", "Rovil Gave Pareno"],
+  "class": "10 - Uranium ICT\\FCS",
+  "cover": {
+    "src": "images/cover.jpg",
+    "alt": "Hotel suite with warm wood panelling, a wall-mounted TV, a console table and twin beds.",
+    "w": 1800,
+    "h": 1350
+  },
+  "sections": [
+    {
+      "id": "town",
+      "title": "Town Center Hotels"
+    },
+    {
+      "id": "coastal",
+      "title": "Coastal Resorts & Beachfront Hotels"
+    },
+    {
+      "id": "more",
+      "title": "More Places to Stay"
+    }
+  ],
+  "stays": [
+    {
+      "index": 1,
+      "num": "1",
+      "id": "nine-balconies",
+      "section": "town",
+      "name": "Nine Balconies Island Stay",
+      "area": "Brgy. San Miguel",
+      "tagline": null,
+      "paragraphs": [
+        "Nine Balconies Island stay. Located on Nepomuceno St, Brgy. San Miguel.",
+        "A 4-star, DOT-accredited boutique hotel with private balconies, an on-site restaurant, Wi-Fi, and pet-friendly rooms starting around ₱3,220/night.",
+        "Contact: +63 928 517 2593."
+      ],
+      "facts": [],
+      "rating": "4.5",
+      "reviews": null,
+      "pricePerNight": 3220,
+      "images": [
+        {
+          "src": "images/01-nine-balconies.jpg",
+          "alt": "Nine Balconies Island Stay at night, a five-storey corner building with lit balconies.",
+          "w": 165,
+          "h": 220
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "num": "2",
+      "id": "hotel-marinduque",
+      "section": "town",
+      "name": "Hotel Marinduque",
+      "area": "Brgy. Isok 1",
+      "tagline": null,
+      "paragraphs": [
+        "Located on Pamintuan St, Brgy. Isok 1. A DOT-accredited hotel known for spotless rooms and complimentary breakfast.",
+        "Contact: 0907-672-6768."
+      ],
+      "facts": [],
+      "rating": "4.7",
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/02-hotel-marinduque.jpg",
+          "alt": "Hotel Marinduque, a white and brick building on Pamintuan Street with a van parked outside.",
+          "w": 294,
+          "h": 220
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "num": "3",
+      "id": "hotel-zenturia",
+      "section": "town",
+      "name": "Hotel Zenturia",
+      "area": "Magsaysay Rd.",
+      "tagline": null,
+      "paragraphs": [
+        "Located at 2-14 Magsaysay Rd. A 3-star highway hotel (4.3/5) offering a rooftop deck, café, massage services, free Wi-Fi, and parking starting around ₱2,957/night."
+      ],
+      "facts": [],
+      "rating": "4.3",
+      "reviews": null,
+      "pricePerNight": 2957,
+      "images": [
+        {
+          "src": "images/03-hotel-zenturia.jpg",
+          "alt": "Hotel Zenturia, a tall white building with balconies under a cloudy blue sky.",
+          "w": 846,
+          "h": 1129
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "num": "4",
+      "id": "the-boac-hotel",
+      "section": "town",
+      "name": "The Boac Hotel",
+      "area": "Brgy. San Miguel",
+      "tagline": "Comfortable Accommodation",
+      "paragraphs": [
+        "Located at Deogracias Cor., Brgy. San Miguel. A DOT-accredited heritage-district hotel next to the town plaza.",
+        "Contact: (042) 332-1121 / 0939-922-8399."
+      ],
+      "facts": [],
+      "rating": "4.0",
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/04-the-boac-hotel.jpg",
+          "alt": "The Boac Hotel, a blue and tan corner building with potted plants along the sidewalk.",
+          "w": 294,
+          "h": 220
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "num": "5",
+      "id": "tahanan-sa-isok",
+      "section": "town",
+      "name": "Tahanan sa Isok",
+      "area": "Brgy. Isok 1",
+      "tagline": "Comfort",
+      "paragraphs": [
+        "Located at 5 Canovas St, T. Roque St, Brgy. Isok 1. A traditional hotel featuring an outdoor swimming pool, on-site restaurant, and budget-friendly rooms.",
+        "Contact: (042) 332-1231 / 0927-290-4599."
+      ],
+      "facts": [],
+      "rating": "3.9",
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/05-tahanan-sa-isok.jpg",
+          "alt": "Outdoor swimming pool with palms and low buildings at Tahanan sa Isok.",
+          "w": 294,
+          "h": 220
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "num": "6",
+      "id": "abbys-place",
+      "section": "town",
+      "name": "Abby's Place Hotel",
+      "area": "Brgy. Malusak",
+      "tagline": "24-Hour Front Desk",
+      "paragraphs": [
+        "Abby's Place Hotel. Located in Brgy. Malusak. A commercial town hotel listed on the Province of Marinduque Official Website.",
+        "Contact: (042) 332-2643 / 0999-992-3243."
+      ],
+      "facts": [],
+      "rating": null,
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/06-abbys-place.jpg",
+          "alt": "Abby's Place Hotel, a tall yellow and pink building above a town street.",
+          "w": 165,
+          "h": 220
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "num": "8",
+      "id": "balar-hotel-spa",
+      "section": "coastal",
+      "name": "Balar Hotel and Spa",
+      "area": "Brgy. Balaring",
+      "tagline": null,
+      "paragraphs": [
+        "Balar Hotel and Spa. Located in Brgy. Balaring. A DOT-accredited coastal hotel with direct beach access, a full-service spa, restaurant, and balcony rooms starting around ₱3,793/night.",
+        "Contact: (042) 704-0194 / 0917-882-2527."
+      ],
+      "facts": [],
+      "rating": "4.6",
+      "reviews": null,
+      "pricePerNight": 3793,
+      "images": [
+        {
+          "src": "images/07-balar-hotel-spa-1.jpg",
+          "alt": "Entrance of Balar Hotel and Spa, a grey two-storey building with the Balar sign.",
+          "w": 294,
+          "h": 220
+        },
+        {
+          "src": "images/07-balar-hotel-spa-2.jpg",
+          "alt": "Sunset over the sea.",
+          "w": 294,
+          "h": 220
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "num": "9",
+      "id": "marina-marinduque",
+      "section": "coastal",
+      "name": "Marina Marinduque Hotel and Resort",
+      "area": "Brgy. Balaring",
+      "tagline": null,
+      "paragraphs": [
+        "Marina Marinduque Hotel and Resort. Located on Balaring Beach Side, Brgy. Balaring. A DOT-accredited beachfront resort (4.4/5) with a swimming pool, hot tub, mini-golf, and bar."
+      ],
+      "facts": [],
+      "rating": "4.4",
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/08-marina-marinduque.jpg",
+          "alt": "Marina Marinduque Hotel and Resort lit up at dusk, with the pool in front.",
+          "w": 846,
+          "h": 634
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "num": "10",
+      "id": "villa-worth",
+      "section": "coastal",
+      "name": "Villa Worth",
+      "area": "Purok Bangus",
+      "tagline": null,
+      "paragraphs": [
+        "Villa Worth. Located in Purok Bangus. A Bali-inspired beachfront villa (4.7/5) 20 meters from the beach with a pool, ocean-view bar, shared kitchen, and port pickup starting around ₱10,000/night.",
+        "Contact: +63 917 877 2017."
+      ],
+      "facts": [],
+      "rating": "4.7",
+      "reviews": null,
+      "pricePerNight": 10000,
+      "images": [
+        {
+          "src": "images/09-villa-worth-1.jpg",
+          "alt": "Villa Worth's pool and open-air living area at night.",
+          "w": 165,
+          "h": 220
+        },
+        {
+          "src": "images/09-villa-worth-2.jpg",
+          "alt": "Fishermen and a red and yellow boat on a dark-sand beach.",
+          "w": 294,
+          "h": 220
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "num": "11",
+      "id": "casita-agnes",
+      "section": "coastal",
+      "name": "Casita Agnes Private Resort",
+      "area": "Brgy. Laylay",
+      "tagline": null,
+      "paragraphs": [
+        "Casita Agnes Private Resort. Located in Sitio Capala, Brgy. Laylay. A beachside cottage resort (4.6/5) with a pool, hot water, and Wi-Fi starting around ₱2,013/night."
+      ],
+      "facts": [],
+      "rating": "4.6",
+      "reviews": null,
+      "pricePerNight": 2013,
+      "images": [
+        {
+          "src": "images/10-casita-agnes-1.jpg",
+          "alt": "Pool with a thatched umbrella and palm trees at Casita Agnes.",
+          "w": 294,
+          "h": 220
+        },
+        {
+          "src": "images/10-casita-agnes-2.jpg",
+          "alt": "Arched wooden cottages lit up at night at Casita Agnes.",
+          "w": 294,
+          "h": 220
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "num": "12",
+      "id": "adis-resort",
+      "section": "coastal",
+      "name": "Adi's Resort Hotel and Restaurant",
+      "area": "Brgy. Ihatub",
+      "tagline": null,
+      "paragraphs": [
+        "Located in Brgy. Ihatub. A DOT-accredited seaside resort and restobar (4.4/5) with direct shoreline access.",
+        "Contact: 0997-415-4059."
+      ],
+      "facts": [],
+      "rating": "4.4",
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/11-adis-resort.jpg",
+          "alt": "Adi's Resort, a blue-railed building behind coconut palms with white steps up from a gravel lot.",
+          "w": 640,
+          "h": 480
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "num": "13",
+      "id": "eastpoint-hotel",
+      "section": "coastal",
+      "name": "Eastpoint Hotel",
+      "area": "Southern Coastal Road",
+      "tagline": null,
+      "paragraphs": [
+        "Located along the Southern Coastal Road. A 3-star coastal hotel (4.1/5) offering kid- and pet-friendly rooms with free parking."
+      ],
+      "facts": [],
+      "rating": "4.1",
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/12-eastpoint-hotel.jpg",
+          "alt": "Eastpoint Hotel's green and white facade with two staircases.",
+          "w": 294,
+          "h": 220
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "num": "14",
+      "id": "ab-coral-resort",
+      "section": "coastal",
+      "name": "A&B Coral Resort",
+      "area": "Brgy. Balaring",
+      "tagline": null,
+      "paragraphs": [
+        "Located in Brgy. Balaring. A seaside resort (4.6/5) featured on TripAdvisor's Top Boac Hotels with direct shoreline access. Contact: 0947-556-8986.",
+        "A&A Beach Resort. Located in Brgy. Laylay. A DOT-accredited beachfront resort, restaurant, and catering venue. Contact: (042) 332-2817 / 0920-949-1376."
+      ],
+      "facts": [],
+      "rating": "4.6",
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/13-ab-coral-resort.jpg",
+          "alt": "Covered open-air dining area with checkered tablecloths and potted plants.",
+          "w": 846,
+          "h": 634
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "num": "15",
+      "id": "gracias-beach-resort",
+      "section": "coastal",
+      "name": "Gracia's Beach Resort",
+      "area": "Brgy. Balaring",
+      "tagline": null,
+      "paragraphs": [
+        "Located in Brgy. Balaring. A DOT-accredited seaside resort listed on the Marinduque Guide Accredited Roster."
+      ],
+      "facts": [],
+      "rating": null,
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/14-gracias-beach-resort.jpg",
+          "alt": "Gracia's Beach Resort, a red and cream building with a steep roof beside the pool.",
+          "w": 531,
+          "h": 744
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "num": "16",
+      "id": "boac-beach-guesthouse",
+      "section": "coastal",
+      "name": "Boac Beach Guesthouse",
+      "area": "Brgy. Laylay",
+      "tagline": null,
+      "paragraphs": [
+        "Located in Sitio Capala, Laylay, this beachfront guesthouse (5.0/5) offers private rooms starting around ₱2,913/night."
+      ],
+      "facts": [],
+      "rating": "5.0",
+      "reviews": null,
+      "pricePerNight": 2913,
+      "images": [
+        {
+          "src": "images/15-boac-beach-guesthouse.jpg",
+          "alt": "Two-storey white guesthouse with a dark balcony railing and a thatched cottage behind it.",
+          "w": 679,
+          "h": 452
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "num": "17",
+      "id": "happy-bunnys",
+      "section": "more",
+      "name": "Happy Bunny's Lodging House",
+      "area": "Mercado",
+      "tagline": null,
+      "paragraphs": [],
+      "facts": [
+        [
+          "Address",
+          "Nieva Street, Mercado, Boac"
+        ],
+        [
+          "Highlights",
+          "Long-running, no-frills converted residential lodging house located right in the Mercado town center."
+        ]
+      ],
+      "rating": "4.5",
+      "reviews": 16,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/16-happy-bunnys.jpg",
+          "alt": "Happy Bunny's Lodging House on a narrow lane with pink flowers in the foreground.",
+          "w": 294,
+          "h": 220
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "num": "18",
+      "id": "kennedy-paige",
+      "section": "more",
+      "name": "Kennedy Paige Transient Inn",
+      "area": "Brgy. Santol",
+      "tagline": null,
+      "paragraphs": [],
+      "facts": [
+        [
+          "Address",
+          "Purok 6, Barangay Santol, Boac"
+        ],
+        [
+          "Highlights",
+          "Affordable air-conditioned rooms (noted by guests around ₱1,300/night with silog breakfast) and a nearby family-run restaurant"
+        ]
+      ],
+      "rating": "4.3",
+      "reviews": 16,
+      "pricePerNight": 1300,
+      "images": [
+        {
+          "src": "images/17-kennedy-paige.jpg",
+          "alt": "Two-storey light blue inn with a covered walkway and a low fence.",
+          "w": 846,
+          "h": 634
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "num": "19",
+      "id": "casa-al-mare",
+      "section": "more",
+      "name": "Casa Al Mare Marinduque",
+      "area": "Boac–Gasan–Torrijos Rd",
+      "tagline": null,
+      "paragraphs": [],
+      "facts": [
+        [
+          "Address",
+          "Boac - Gasan - Torrijos Rd, Boac"
+        ],
+        [
+          "Highlights",
+          "Fully air-conditioned beachfront vacation home with a balcony, grilling area, and direct access to a barrier reef for family or group stays."
+        ]
+      ],
+      "rating": "5.0",
+      "reviews": 5,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/18-casa-al-mare.jpg",
+          "alt": "Casa Al Mare, a white gabled house with a balcony, lit at dusk.",
+          "w": 846,
+          "h": 565
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "num": "20",
+      "id": "freedom-eco-adventure-park",
+      "section": "more",
+      "name": "Freedom Eco Adventure Park",
+      "area": "Brgy. Bunganay",
+      "tagline": null,
+      "paragraphs": [
+        "Brgy. Bunganay. 3-star inland adventure resort (4.4/5) featuring two outdoor pools, bamboo cottages, and an on-site restaurant starting around ₱3,810/night."
+      ],
+      "facts": [],
+      "rating": "4.4",
+      "reviews": null,
+      "pricePerNight": 3810,
+      "images": [
+        {
+          "src": "images/19-freedom-eco-adventure-park.jpg",
+          "alt": "Aerial view of the swimming pool and red-roofed cottages at Freedom Eco Adventure Park.",
+          "w": 557,
+          "h": 418
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "num": "21",
+      "id": "amsterdam-palace",
+      "section": "more",
+      "name": "Amsterdam Palace Marinduque",
+      "area": "Boac",
+      "tagline": null,
+      "paragraphs": [
+        "Boac. Specialty themed hotel stay in Boac."
+      ],
+      "facts": [],
+      "rating": null,
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/20-amsterdam-palace.jpg",
+          "alt": "Single-storey white building with a red roof and window air-conditioners, with potted plants in front.",
+          "w": 742,
+          "h": 413
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "num": "22",
+      "id": "ovm-boarding-house",
+      "section": "more",
+      "name": "OVM Boarding House and Computer Services",
+      "area": "Gov. D. Reyes St",
+      "tagline": null,
+      "paragraphs": [
+        "Gov. D. Reyes St (beside ESTI). Basic transient rooms (3.3/5) for students, workers, and budget travelers."
+      ],
+      "facts": [],
+      "rating": "3.3",
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/21-ovm-boarding-house.jpg",
+          "alt": "Two-storey boarding house behind palm plants.",
+          "w": 192,
+          "h": 144
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "num": "23",
+      "id": "rezidencia-faeldo",
+      "section": "more",
+      "name": "Rezidencia Faeldo Resort and Cafe",
+      "area": "Gasan",
+      "tagline": null,
+      "paragraphs": [],
+      "facts": [
+        [
+          "Location",
+          "Gasan, Boac"
+        ],
+        [
+          "Highlight",
+          "Farm-to-table cafe resort with pool and glamping in Gasan with (4.7/5) ratings"
+        ]
+      ],
+      "rating": "4.7",
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/22-rezidencia-faeldo.jpg",
+          "alt": "Blue A-frame cabins beside a small pool at Rezidencia Faeldo.",
+          "w": 552,
+          "h": 553
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "num": "24",
+      "id": "bonceli-residence",
+      "section": "more",
+      "name": "Bonceli Residence",
+      "area": "Brgy. Cawit",
+      "tagline": null,
+      "paragraphs": [
+        "Purok 1, Brgy. Cawit. Whole-home vacation rental (4.84/5) sleeping up to eight guests with a rooftop lounge area."
+      ],
+      "facts": [],
+      "rating": "4.84",
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/23-bonceli-residence.jpg",
+          "alt": "Lit Bonceli sign above a tiled pool and planters at night.",
+          "w": 640,
+          "h": 480
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "num": "25",
+      "id": "amoingon-coastal-homestays",
+      "section": "more",
+      "name": "Amoingon Coastal Homestays",
+      "area": "Brgy. Amoingon",
+      "tagline": null,
+      "paragraphs": [
+        "Brgy. Amoingon. Beachfront transient cottages and private rentals serving Amoingon Beach in southern Boac."
+      ],
+      "facts": [],
+      "rating": null,
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/24-amoingon-coastal-homestays.jpg",
+          "alt": "Two-storey wooden cottages with thatched roofs among coconut palms.",
+          "w": 640,
+          "h": 480
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "num": "25",
+      "id": "maison-de-soleil-bo",
+      "section": "more",
+      "name": "Maison de Soleil BO",
+      "area": "Brgy. Bangbangalon",
+      "tagline": null,
+      "paragraphs": [
+        "Brgy. Bangbangalon. Private single-unit homestay (5.0/5) located 1.5 km from the beach and 2 km from the town proper.",
+        "Contact: +63 939 532 8436."
+      ],
+      "facts": [],
+      "rating": "5.0",
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/25-maison-de-soleil-bo.jpg",
+          "alt": "Cream two-storey house with a balcony and white gates.",
+          "w": 626,
+          "h": 470
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "num": "26",
+      "id": "fully-furnished-beach-house",
+      "section": "more",
+      "name": "Fully Furnished Beach House",
+      "area": "Brgy. Laylay",
+      "tagline": null,
+      "paragraphs": [
+        "Located in Brgy. Laylay. Beachfront B&B room rental for up to 3 guests."
+      ],
+      "facts": [
+        [
+          "Features & Amenities",
+          "Includes an open rooftop deck with ocean views, a downstairs living and dining area, full kitchen access, private hot-and-cold bathrooms, free Wi-Fi, and direct beach access."
+        ]
+      ],
+      "rating": null,
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/26-fully-furnished-beach-house.jpg",
+          "alt": "Covered dining area and arched thatched cottages at night.",
+          "w": 480,
+          "h": 640
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "num": "27",
+      "id": "balai-la-hi",
+      "section": "more",
+      "name": "Balai La-Hi",
+      "area": "Brgy. Cawit",
+      "tagline": null,
+      "paragraphs": [
+        "Located in Brgy. Cawit. Quiet coastal homestay renting private suites (Habagat & Amihan). Offers individual suites and cottages (such as the Traveler's Cottage, Sunrise Suite, Habagat, and Amihan rooms) as well as whole-house rentals of Porto (a 3-bedroom beachfront house sleeping up to 10 guests)."
+      ],
+      "facts": [],
+      "rating": null,
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/27-balai-la-hi.jpg",
+          "alt": "White two-storey house with a thatched roof among trees.",
+          "w": 640,
+          "h": 480
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "num": "28",
+      "id": "lucky-7-pension-house",
+      "section": "more",
+      "name": "Lucky 7 Pension House",
+      "area": "Brgy. Murallon",
+      "tagline": null,
+      "paragraphs": [],
+      "facts": [
+        [
+          "Location",
+          "Mercader St (corner Gov. D. Reyes St), Brgy. Murallon, Boac, Marinduque—located right in the town proper beside the Boac Public Market and within walking distance of local eateries and jeepney terminals."
+        ],
+        [
+          "Rooms & Features",
+          "A long-running, no-frills budget pension house geared toward backpackers, solo travelers, and transient guests—offering fan rooms, dormitory bunks, and air-conditioned private rooms with 24/7 water supply."
+        ]
+      ],
+      "rating": null,
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/28-lucky-7-pension-house.jpg",
+          "alt": "Lucky 7 Pension House above shops on a busy market street.",
+          "w": 512,
+          "h": 512
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "num": "29",
+      "id": "robertos-hideaway",
+      "section": "more",
+      "name": "Roberto's Hideaway Beach Resort",
+      "area": "Brgy. Cawit",
+      "tagline": null,
+      "paragraphs": [
+        "Located along the coast in Barangay Cawit, this family-friendly beachfront property features direct beach access, outdoor cottages, and air-conditioned rooms. You can browse additional photos or message them directly for current room rates on the …"
+      ],
+      "facts": [],
+      "rating": null,
+      "reviews": null,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/29-robertos-hideaway.jpg",
+          "alt": "Red umbrella and stone tables on a sandy patio with the sea beyond.",
+          "w": 257,
+          "h": 194
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "num": "30",
+      "id": "3es-love-bay",
+      "section": "more",
+      "name": "3E's Love Bay Beach Resort & Hotel",
+      "area": "Southern coastal road",
+      "tagline": null,
+      "paragraphs": [],
+      "facts": [
+        [
+          "Location",
+          "CR4G+73F, Boac, Marinduque (along the southern coastal road)"
+        ],
+        [
+          "Highlights",
+          "A seaside resort and hotel offering beachfront access and 24-hour front desk operations along Boac's western coast"
+        ]
+      ],
+      "rating": "3.9",
+      "reviews": 13,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/30-3es-love-bay.jpg",
+          "alt": "3E's Love Bay Beach Resort & Hotel signs along the road.",
+          "w": 550,
+          "h": 734
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "num": "31",
+      "id": "villa-almin",
+      "section": "more",
+      "name": "Villa Almin",
+      "area": "Inland southern Boac",
+      "tagline": null,
+      "paragraphs": [],
+      "facts": [
+        [
+          "Location",
+          "9RRG+V5, Boac, Marinduque (inland southern Boac near Brgy. Bunganay)"
+        ],
+        [
+          "Highlights",
+          "A private residential villa stay in Boac"
+        ]
+      ],
+      "rating": "5.0",
+      "reviews": 2,
+      "pricePerNight": null,
+      "images": [
+        {
+          "src": "images/31-villa-almin.jpg",
+          "alt": "Villa Almin lit in purple at night.",
+          "w": 192,
+          "h": 144
+        }
+      ]
+    }
+  ]
+}
